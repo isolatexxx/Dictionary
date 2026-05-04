@@ -39,7 +39,7 @@
             this.label1.AutoSize = true;
             this.label1.Font = new System.Drawing.Font("Courier New", 20.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.label1.ForeColor = System.Drawing.Color.Black;
-            this.label1.Location = new System.Drawing.Point(140, 35);
+            this.label1.Location = new System.Drawing.Point(99, 56);
             this.label1.Name = "label1";
             this.label1.Size = new System.Drawing.Size(158, 31);
             this.label1.TabIndex = 0;
@@ -52,7 +52,7 @@
             this.buttonGame.FlatAppearance.BorderSize = 2;
             this.buttonGame.Font = new System.Drawing.Font("Courier New", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.buttonGame.ForeColor = System.Drawing.Color.Black;
-            this.buttonGame.Location = new System.Drawing.Point(115, 116);
+            this.buttonGame.Location = new System.Drawing.Point(101, 134);
             this.buttonGame.Name = "buttonGame";
             this.buttonGame.Size = new System.Drawing.Size(156, 42);
             this.buttonGame.TabIndex = 1;
@@ -67,7 +67,7 @@
             this.buttonResults.FlatAppearance.BorderSize = 2;
             this.buttonResults.Font = new System.Drawing.Font("Courier New", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(204)));
             this.buttonResults.ForeColor = System.Drawing.Color.Black;
-            this.buttonResults.Location = new System.Drawing.Point(142, 222);
+            this.buttonResults.Location = new System.Drawing.Point(101, 205);
             this.buttonResults.Name = "buttonResults";
             this.buttonResults.Size = new System.Drawing.Size(156, 42);
             this.buttonResults.TabIndex = 2;
@@ -79,7 +79,7 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(249)))), ((int)(((byte)(239)))), ((int)(((byte)(206)))));
-            this.ClientSize = new System.Drawing.Size(554, 447);
+            this.ClientSize = new System.Drawing.Size(360, 329);
             this.Controls.Add(this.buttonResults);
             this.Controls.Add(this.buttonGame);
             this.Controls.Add(this.label1);
